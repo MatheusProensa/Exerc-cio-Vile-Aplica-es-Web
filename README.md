@@ -1,16 +1,31 @@
-# React + Vite
+# Exercício Aplicação Web
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto desenvolvido como prática de **React** na disciplina de Sistemas de Informação.
 
-Currently, two official plugins are available:
+## Tecnologias utilizadas
+React  
+React Router DOM  
+JavaScript  
+HTML  
+CSS  
+Bootstrap  
+Vite  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Objetivo
+Aplicar conceitos de desenvolvimento front-end com React, utilizando componentes, rotas e estrutura de aplicações web.
 
-## React Compiler
+## Projeto
+Projeto criado com Vite + React, utilizando organização baseada em componentes e navegação entre páginas.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Funcionalidades
+- Navegação entre páginas sem recarregar
+- Página Home  
+- Página de Contato  
+- Página de Suporte  
+- Página de Cadastro de Aluno  
+- Página de Cadastro de Professor  
+- Menu de navegação com React Router  
+- Layout com Bootstrap  
+- Footer fixo na parte inferior da tela  
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Projeto acadêmico
